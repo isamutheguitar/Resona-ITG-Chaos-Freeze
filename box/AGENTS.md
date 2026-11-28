@@ -1,7 +1,7 @@
-﻿# ITG Chaos Freeze 窶・a box app for the Resona Box
+# ITG FREEZE — a box app for the Resona Box
 
 You are working on a Resona **box app** (`org.itg.freeze-box`): the box's whole user interface and
-operation logic 窶・screen, encoders, presets, MIDI and SysEx handling, settings. The
+operation logic — screen, encoders, presets, MIDI and SysEx handling, settings. The
 platform (closed firmware) keeps audio, drivers, storage and safety; the app reaches
 everything through the function table in the resolved SDK's `include/resona/platform.h`. One app is
 installed on a box at a time.

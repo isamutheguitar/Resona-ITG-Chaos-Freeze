@@ -8,7 +8,7 @@
 
 **App ID:** `org.itg.freeze-box`  
 **DSP Dependency:** `org.itg.freeze-dsp` (`0.5.0`)  
-**Version:** `0.5.0` (Resona Platform API 1)  
+**Version:** `0.5.1` (Resona Platform API 1)  
 
 ![ITG Chaos Freeze Box App screen](images/screen.png)
 
@@ -17,7 +17,7 @@ A dedicated performance Box App for **Resona Box** combining latching **Spectral
 ## Setup
 
 1. Install **`org-itg-freeze-dsp.rpk` (`0.5.0`)** into Resona Box storage (Packs / Presets).
-2. Install **`org-itg-freeze-box.rpk` (`0.5.0`)** as the active Box App.
+2. Install **`org-itg-freeze-box.rpk` (`0.5.1`)** as the active Box App.
 3. On startup, the App automatically binds `org.itg.freeze-dsp` (`0.5.0`) and restores your saved `MODE`, Depth/Character, and `MIX` preferences.
 
 ## Two Modes & EXP (`CC #68`) Integration
@@ -57,7 +57,7 @@ A dedicated performance Box App for **Resona Box** combining latching **Spectral
 ## Building & Deploying
 
 1. Build, check, and import **`org.itg.freeze-dsp` (`0.5.0`)** into the Resona Box sound module bank first (see `../itg_freeze_dsp/README.md`).
-2. Build and install **`ITG Chaos Freeze` (`0.5.0`)**:
+2. Build and install **`ITG Chaos Freeze` (`0.5.1`)**:
 
 ```powershell
 resona-lab app build .

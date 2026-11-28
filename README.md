@@ -13,7 +13,7 @@ Captures incoming audio into a phase-locked `1024`-pt real STFT freeze (`Spectra
 ```text
 Resona-ITG-Chaos-Freeze/
 ├── dsp/       # Sound Module (org.itg.freeze-dsp v0.5.0)
-├── box/       # Companion Box App (org.itg.freeze-box v0.5.0)
+├── box/       # Companion Box App (org.itg.freeze-box v0.5.1)
 └── LICENSE    # GNU General Public License v3.0
 ```
 

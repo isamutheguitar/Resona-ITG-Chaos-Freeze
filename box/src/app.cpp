@@ -31,7 +31,9 @@
 #include <resona/math.h>
 #include <resona/platform.h>
 #include <resona/rgb.h>
+#include <resona/startup_helpers.h>
 #include <resona/ui.h>
+#include "itg_splash.h"
 
 namespace {
 
@@ -468,6 +470,10 @@ int init(void *state, const resona_platform *platform)
 {
     AppState *s = static_cast<AppState *>(state);
     s->p = platform;
+    const int splash = resona_startup_splash_apply(platform, kItgSplash, sizeof kItgSplash);
+    if (splash < 0 && splash != RESONA_ERR_UNSUPPORTED && platform && platform->log) {
+        platform->log("ITG Splash: boot animation could not be saved");
+    }
     store_load(*s);
     s->frozen = false;
     s->exp_cc = 0u;
