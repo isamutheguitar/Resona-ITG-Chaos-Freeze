@@ -1,0 +1,24 @@
+{
+  "enabled": false,
+  "entries": {
+    "mobile": "mobile/index.html",
+    "web": "web/index.html"
+  },
+  "entry": "mobile/index.html",
+  "format": "clcontrol",
+  "id": "org.itg.freeze-box.controller",
+  "interfaces": [
+    "web",
+    "mobile"
+  ],
+  "name": "ITG Chaos Freeze",
+  "permissions": [
+    "midi"
+  ],
+  "target": {
+    "appId": "org.itg.freeze-box",
+    "appVersion": "0.5.0",
+    "protocolVersion": 1
+  },
+  "version": 1
+}

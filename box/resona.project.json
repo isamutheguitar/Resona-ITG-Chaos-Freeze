@@ -1,0 +1,11 @@
+{
+  "name": "ITG Chaos Freeze",
+  "id": "org.itg.freeze-box",
+  "version": "0.5.0",
+  "api": 1,
+  "description": "Dedicated 320x172 latch freeze & granular destroy Box App paired with org.itg.freeze-dsp.",
+  "kind": "app",
+  "sources": [
+    "src/app.cpp"
+  ]
+}
