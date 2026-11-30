@@ -1,6 +1,9 @@
 # Resona-ITG-Chaos-Freeze
 
-![ITG Chaos Freeze Box App](box/images/screen.png)
+<p align="left">
+  <img src="box/images/cover.jpg" alt="ITG Chaos Freeze Cover" width="220" />
+  <img src="box/images/screen.png" alt="ITG Chaos Freeze Box App" width="409" />
+</p>
 
 Polyphonic **SpectralFreeze** sustainer and **Granular Pad / Destroy** **DSP Sound Module** and **Resona Box App** for the **LIVTRA Resona Box**.
 
